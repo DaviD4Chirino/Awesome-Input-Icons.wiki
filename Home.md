@@ -1,6 +1,6 @@
 Welcome to the Awesome-Input-Icons wiki!
 
 
-* [ActionIconGlobal](https://github.com/DaviD4Chirino/Awesome-Input-Icons/wiki/ActionIconGlobal)
-* [ActionIcon](https://github.com/DaviD4Chirino/Awesome-Input-Icons/wiki/ActionIcon)
-* [ActionIconTextureRect](https://github.com/DaviD4Chirino/Awesome-Input-Icons/wiki/ActionIconTextureRect)
+* [InputIconGlobal](https://github.com/DaviD4Chirino/Awesome-Input-Icons/wiki/ActionIconGlobal)
+* [InputIcon](https://github.com/DaviD4Chirino/Awesome-Input-Icons/wiki/ActionIcon)
+* [InputIconTextureRect](https://github.com/DaviD4Chirino/Awesome-Input-Icons/wiki/ActionIconTextureRect)
